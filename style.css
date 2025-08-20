@@ -1,0 +1,291 @@
+/* General Body Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #ece9e6, #ffffff); /* Light gradient background */
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header Styles */
+header {
+    background-color: #2c3e50; /* Dark blue */
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    letter-spacing: 1.5px;
+}
+
+header p.description {
+    font-size: 1.3rem;
+    color: #ecf0f1;
+}
+
+/* Container for main content */
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    flex-grow: 1; /* Allows container to expand */
+}
+
+/* Buttons */
+button, .button {
+    padding: 12px 25px;
+    margin: 10px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-decoration: none; /* For .button class */
+    display: inline-block; /* For .button class */
+    text-align: center;
+}
+
+button:hover, .button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.btn-random {
+    background-color: #3498db; /* Blue */
+    color: white;
+}
+
+.btn-random:hover {
+    background-color: #2980b9;
+}
+
+.btn-create {
+    background-color: #2ecc71; /* Green */
+    color: white;
+}
+
+.btn-create:hover {
+    background-color: #27ae60;
+}
+
+.btn-latest {
+    background-color: #f39c12; /* Orange */
+    color: white;
+}
+
+.btn-latest:hover {
+    background-color: #e67e22;
+}
+
+/* Forms */
+form {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+select, input[type=text], textarea {
+    width: calc(100% - 20px); /* Adjust for padding */
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Include padding in width */
+}
+
+textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+/* Messages */
+.message {
+    color: #e74c3c; /* Red */
+    background-color: #fce4e4;
+    border: 1px solid #e74c3c;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Links */
+a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #2980b9;
+}
+
+.back-link {
+    margin-top: 25px;
+    display: inline-block;
+}
+
+/* List Styles (for search results/help page) */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+ul.results li, .container ul li {
+    background: #f8f9fa;
+    margin-bottom: 12px;
+    padding: 18px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    transition: transform 0.2s ease;
+}
+
+ul.results li:hover, .container ul li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.book-type {
+    font-size: 0.9rem;
+    color: #777;
+    margin-top: 8px;
+}
+
+.book-content-preview {
+    font-size: 0.95rem;
+    color: #666;
+    margin-top: 10px;
+    word-wrap: break-word; /* Ensures long text breaks */
+}
+
+/* Preformatted text (for view.php) */
+pre {
+    white-space: pre-wrap;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    background: #fdfdfd;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* For 'Imaged Book' type in view.php */
+.image-book-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.responsive-image {
+    max-width: 100%; /* Ensures the image doesn't overflow its container */
+    height: auto; /* Maintains aspect ratio */
+    display: block; /* Removes extra space below the image */
+    margin: 0 auto; /* Centers the image */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.image-url-text {
+    font-size: 0.9em;
+    color: #666;
+    text-align: center;
+    word-wrap: break-word;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: auto; /* Pushes footer to bottom */
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #777;
+    background-color: #f0f2f5;
+    border-top: 1px solid #e0e0e0;
+}
+/* Existing styles ... */
+
+/* New Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes popIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Apply animations to specific elements */
+.animated-header {
+    animation: fadeInDown 1s ease-out;
+}
+
+.animated-description {
+    animation: fadeInDown 1.2s ease-out;
+    animation-delay: 0.2s;
+    animation-fill-mode: backwards; /* Ensures element stays at start state before animation */
+}
+
+.animated-button {
+    animation: popIn 0.6s ease-out;
+    animation-fill-mode: backwards;
+    /* Delay will be applied dynamically via JS */
+}
+
+.animated-footer {
+    animation: fadeInUp 1s ease-out;
+    animation-delay: 0.5s;
+    animation-fill-mode: backwards;
+}
